@@ -22,7 +22,7 @@ permalink: /support/
 
         <div>
             <h3 class="text-xl font-bold text-white mb-3">Can I use my own photos?</h3>
-            <p class="text-white/80">Not yet. Right now, schedules use the built-in image library. If you’re missing something, go to <strong>Settings &gt; Feedback &gt; Suggest an Image</strong> and tell us what you need.</p>
+            <p class="text-white/80">Not yet. Schedules use the built-in image library. Where available, use <strong>Settings &gt; Support &gt; Provide Feedback</strong> to suggest an image.</p>
         </div>
 
         <div>
@@ -57,7 +57,7 @@ permalink: /support/
 
         <div>
             <h3 class="text-xl font-bold text-white mb-3">How do I manage or cancel my subscription?</h3>
-            <p class="text-white/80">Open <strong>Settings &gt; Subscription Center</strong> in the app, or manage your plan in iOS Settings &gt; Your Name &gt; Subscriptions.</p>
+            <p class="text-white/80">In the app’s Settings, open <strong>Subscription Center</strong> or <strong>Manage Subscriptions</strong>. You can also manage your plan in iOS Settings &gt; Your Name &gt; Subscriptions.</p>
         </div>
     </div>
 </section>
@@ -66,20 +66,20 @@ permalink: /support/
     <h1 class="text-4xl font-bold text-white mb-8">Still Need Help?</h1>
     
     <div class="space-y-6 text-left">
-        <p class="text-white/80">You can reach us right from the app:</p>
+        <p class="text-white/80">Available options depend on your privacy settings:</p>
 
         <ul class="text-white/80 text-left max-w-2xl mx-auto space-y-2">
             <li class="flex items-start space-x-2">
                 <span class="text-accent-brightened">•</span>
-                <span><strong>Settings &gt; Feedback</strong> for bug reports, feature requests, or image suggestions</span>
+                <span><strong>Settings &gt; Support &gt; Provide Feedback</strong> for bug reports, feature requests, or image suggestions</span>
             </li>
             <li class="flex items-start space-x-2">
                 <span class="text-accent-brightened">•</span>
-                <span><strong>Settings &gt; Subscription Center</strong> for billing questions</span>
+                <span><strong>Settings &gt; Support &gt; Subscription Center</strong> or <strong>Settings &gt; Manage Subscriptions</strong> for subscriptions</span>
             </li>
         </ul>
 
-        <p class="text-white/80">Or email us directly. Including your device model, iOS version, and app version helps us troubleshoot faster.</p>
+        <p class="text-white/80">Parents and caregivers can email us directly. Including your device model, iOS version, and app version helps us troubleshoot faster.</p>
 
         <a href="mailto:{{ site.support_email }}?subject=Tailored%20Pics%20Support%20Request&body=Device%20Model:%20%0AiOS%20Version:%20%0AApp%20Version:%20%0A%0ADescription%20of%20issue:%20%0A" 
            class="inline-flex items-center space-x-3 bg-accent text-white font-bold text-lg px-8 py-4 rounded-xl hover:bg-accent/90 transition-all duration-200 transform hover:scale-105">
